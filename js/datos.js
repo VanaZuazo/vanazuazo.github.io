@@ -27,13 +27,12 @@ const proyectos = [
     ]
   },
   {
-    id: "asistente", nombre: "Asistente de estaciones", icono: "☀", tipo: "Producto · UX/UI · Electron",
+    id: "asistente", nombre: "Asistente secreto", icono: "?", tipo: "Producto · Electron",
     etiquetas: ["Electron", "UX/UI", "Producto"],
-    resumen: "Asistente de productividad que usa las estaciones como metáfora de las fases del ciclo.",
+    resumen: "Un asistente de productividad hecho a mi medida. Pronto les cuento de qué trata.",
     enlaces: [],
     bloques: [
-      ["El problema", ["Las apps de productividad asumen que rindes igual todos los días. Yo noté que mi energía cambia según la fase de mi ciclo, y quise un sistema que lo tome en cuenta. Es mi experiencia, no una regla médica."]],
-      ["En qué me inspiré", []], ["Decisiones que tomé", []], ["Cómo lo hice", []], ["Qué aprendí", []]
+      ["Muy pronto", ["Estoy construyéndolo. Cuando esté listo, aquí cuento la idea, cómo lo hice y qué aprendí."]]
     ]
   },
   {
