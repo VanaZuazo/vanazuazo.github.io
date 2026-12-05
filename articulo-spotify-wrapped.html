@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desmontando mi Spotify Wrapped 2026 · Silvana Guardia</title>
+  <meta name="description" content="Exporté mis 100 canciones del año y las analicé para entender qué me contó Spotify Wrapped y qué no.">
+  <!--=============== FAVICON ===============-->
+  <link rel="icon" href="assets/gatos/gato-avatar.png">
+  <!--=============== FUENTES ===============-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Roboto+Mono:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <!--=============== CSS ===============-->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/articulo-datos.css">
+</head>
+<body>
+<div class="app">
+  <div class="shell">
+
+    <!-- Barra lateral -->
+    <nav class="sidebar" aria-label="Secciones">
+      <div class="menu">
+        <a class="menu__link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C 5 16, 8.5 14, 12 14 C 15.5 14, 19 16, 20 21"/></svg>
+          ABOUT
+        </a>
+        <a class="menu__link" href="proyectos.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20 h8 M12 16 v4"/></svg>
+          PROYECTOS
+        </a>
+        <a class="menu__link menu__link--activo" href="articulos.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h9 l4 4 v14 H6 Z"/><path d="M9 11 h7 M9 15 h7"/></svg>
+          ARTÍCULOS
+        </a>
+        <a class="menu__link" href="recursos.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 L 21 7 V 17 L 12 22 L 3 17 V 7 Z"/></svg>
+          RECURSOS
+        </a>
+        <a class="menu__link" href="blog.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 L 5 15 L 16 4 L 20 8 L 9 19 Z"/><path d="M14 6 L 18 10"/></svg>
+          BLOG
+        </a>
+      </div>
+    </nav>
+
+    <!-- Contenido -->
+    <main class="contenido">
+
+      <header class="topbar">
+        <a class="volver" href="articulos.html">← Volver a artículos</a>
+        <span class="meta">05/12/2026 · 9 MIN DE LECTURA</span>
+      </header>
+
+      <div class="intro__texto">
+        <div class="fila">
+          <span class="chip chip--verde">Python</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Análisis exploratorio</span>
+        </div>
+        <h1 class="titulo-caso"><span class="fino">Desmontando mi</span> <span class="grueso">Spotify Wrapped 2026</span></h1>
+        <p class="bajada">Exporté mis 100 canciones del año, las limpié y las analicé para entender qué me contó Spotify… y qué se guardó.</p>
+      </div>
+
+      <div class="bento">
+
+        <!--==================== ARTÍCULO ====================-->
+        <article class="hoja col-8">
+          <p>Este año Spotify me dijo que escuché <strong>12 084 minutos</strong> de música, que mi artista favorito fue Keane, mi canción más escuchada <em>Sonnet</em> de The Verve y mi género, el pop rock español. Todo muy bonito, pero me quedé con una pregunta: <strong>¿cómo llega Spotify a esas conclusiones?</strong></p>
+          <p>Así que hice lo que haría cualquier persona curiosa con un poco de tiempo libre: descargué mis datos y los analicé por mi cuenta.</p>
+
+          <div class="kpis">
+            <div class="kpi"><span class="kpi__valor">100</span><span class="kpi__etiqueta">canciones</span></div>
+            <div class="kpi"><span class="kpi__valor">61</span><span class="kpi__etiqueta">artistas</span></div>
+            <div class="kpi"><span class="kpi__valor">6 h 34</span><span class="kpi__etiqueta">de playlist</span></div>
+            <div class="kpi"><span class="kpi__valor">49 %</span><span class="kpi__etiqueta">sin género</span></div>
+          </div>
+
+          <!-- Sección: cómo funciona Wrapped -->
+          <h2 id="como-funciona">¿Cómo funciona Wrapped?</h2>
+          <p>A grandes rasgos, cada vez que das play se genera un registro: qué canción, a qué hora y cuánto tiempo la escuchaste. Durante el año esos registros se acumulan, se agrupan por persona y por periodo, y se convierten en indicadores: minutos totales, reproducciones por canción, rankings de artistas y clasificaciones por género o estado de ánimo.</p>
+          <p>Wrapped es la última capa de ese proceso: <strong>un producto de datos personalizado</strong> que convierte métricas en historias con mucho diseño. Lo importante es que trabaja con tu <strong>historial completo de reproducciones</strong>, algo que no tenemos a mano. Lo que sí podemos descargar es una parte del resultado.</p>
+
+          <!-- Sección: extracción -->
+          <h2 id="extraccion">Cómo conseguí los datos</h2>
+          <p>Spotify crea cada año una playlist con tus 100 canciones más escuchadas. Para descargarla usé <strong>Exportify</strong> (exportify.app), una herramienta gratuita que se conecta a tu cuenta con permiso de solo lectura:</p>
+          <ul class="lista">
+            <li>Guardé la playlist <em>Tu top de canciones de 2026</em> en mi biblioteca.</li>
+            <li>Entré a Exportify, presioné <em>Get Started</em> y conecté mi cuenta.</li>
+            <li>Activé la opción de incluir datos de artistas y características de audio.</li>
+            <li>Presioné <em>Export</em> en la playlist y obtuve un CSV de 100 filas y 25 columnas.</li>
+          </ul>
+          <p>Un detalle clave: <strong>el orden de la playlist es el ranking del año</strong>. Mis cinco primeras canciones coinciden exactamente con las del Wrapped, así que agregué una columna con la posición de cada canción.</p>
+
+          <!-- Sección: diccionario -->
+          <h2 id="diccionario">Diccionario de variables</h2>
+          <p>De las 25 columnas, estas fueron las que más usé. Las características de audio son estimaciones de Spotify que van de 0 a 1.</p>
+          <div class="tabla">
+            <table>
+              <thead><tr><th>Variable</th><th>Qué mide</th><th>Rango</th></tr></thead>
+              <tbody>
+                <tr><td>Artist Name(s)</td><td>Artistas de la canción, separados por punto y coma</td><td>Texto</td></tr>
+                <tr><td>Release Date</td><td>Fecha de lanzamiento del álbum o sencillo</td><td>Fecha</td></tr>
+                <tr><td>Popularity</td><td>Qué tan escuchada es la canción en todo Spotify</td><td>0 a 100</td></tr>
+                <tr><td>Genres</td><td>Géneros asociados al artista</td><td>Texto</td></tr>
+                <tr><td>Danceability</td><td>Qué tan bailable es, según ritmo y estabilidad del pulso</td><td>0 a 1</td></tr>
+                <tr><td>Energy</td><td>Intensidad y actividad percibida</td><td>0 a 1</td></tr>
+                <tr><td>Valence</td><td>Positividad musical: qué tan alegre suena</td><td>0 a 1</td></tr>
+                <tr><td>Acousticness</td><td>Probabilidad de que sea acústica</td><td>0 a 1</td></tr>
+                <tr><td>Tempo</td><td>Velocidad en pulsos por minuto</td><td>BPM</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sección: limpieza -->
+          <h2 id="limpieza">Limpieza y preparación</h2>
+          <p>El archivo venía bastante ordenado, pero tenía tres trampas que, si no las ves, te llevan a conclusiones equivocadas:</p>
+          <ul class="lista">
+            <li><strong>Fechas incompletas.</strong> Algunas canciones solo traen el año (<em>1997</em>) y otras la fecha completa. Me quedé solo con el año.</li>
+            <li><strong>Varios artistas en una celda.</strong> Las colaboraciones vienen como <em>Mon Laferte;Juanes</em>. Las separé para tener una fila por artista.</li>
+            <li><strong>Reediciones.</strong> Las canciones de recopilatorios o remasterizaciones aparecen con la fecha de la reedición, no con la original.</li>
+          </ul>
+<pre><code>import pandas as pd
+
+df = pd.read_csv("Tu_top_de_canciones_de_2026.csv")
+
+# El orden de la playlist es el ranking
+df["posicion"] = range(1, len(df) + 1)
+
+# Solo el año de lanzamiento
+df["anio"] = df["Release Date"].astype(str).str[:4].astype(int)
+
+# Una fila por artista
+artistas = (df.assign(artista=df["Artist Name(s)"].str.split(";"))
+              .explode("artista"))</code></pre>
+
+          <!-- Sección: artistas -->
+          <h2 id="artistas">¿Spotify se equivocó con mis artistas?</h2>
+          <p>Lo primero que hice fue contar cuántas canciones tiene cada artista en mi top 100. Keane arrasa con 21, seguido de Arctic Monkeys con 8. Olivia Rodrigo apenas tiene 3.</p>
+          <figure class="figura grafico">
+            <svg viewBox="0 0 640 400" role="img" aria-label="Canciones por artista: Keane 21, Arctic Monkeys 8, Mon Laferte 5, Bomba Estéreo 4, Olivia Rodrigo, Juanes, Madonna y Guaraná 3 cada uno."><text x="0" y="36">Keane</text><rect x="200" y="16" width="380" height="30" rx="6" fill="#2B63E6"/><text x="590" y="38" class="g-num">21</text><text x="0" y="84">Arctic Monkeys</text><rect x="200" y="64" width="145" height="30" rx="6" fill="#C9D8FA"/><text x="355" y="86" class="g-num">8</text><text x="0" y="132">Mon Laferte</text><rect x="200" y="112" width="90" height="30" rx="6" fill="#C9D8FA"/><text x="300" y="134" class="g-num">5</text><text x="0" y="180">Bomba Estéreo</text><rect x="200" y="160" width="72" height="30" rx="6" fill="#C9D8FA"/><text x="282" y="182" class="g-num">4</text><text x="0" y="228">Olivia Rodrigo</text><rect x="200" y="208" width="54" height="30" rx="6" fill="#2B63E6"/><text x="264" y="230" class="g-num">3</text><text x="0" y="276">Juanes</text><rect x="200" y="256" width="54" height="30" rx="6" fill="#C9D8FA"/><text x="264" y="278" class="g-num">3</text><text x="0" y="324">Madonna</text><rect x="200" y="304" width="54" height="30" rx="6" fill="#C9D8FA"/><text x="264" y="326" class="g-num">3</text><text x="0" y="372">Guaraná</text><rect x="200" y="352" width="54" height="30" rx="6" fill="#C9D8FA"/><text x="264" y="374" class="g-num">3</text></svg>
+            <figcaption>Canciones de cada artista dentro de mi top 100, incluyendo colaboraciones.</figcaption>
+          </figure>
+          <p>Pero en mi Wrapped, Olivia es mi <strong>segunda artista</strong> y Arctic Monkeys, el tercero. ¿Cómo puede ser? Comparé el ranking oficial con lo que dice el CSV:</p>
+<pre><code>-- Canciones y mejor posición por artista
+SELECT artista,
+       COUNT(*)      AS canciones,
+       MIN(posicion) AS mejor_posicion
+FROM canciones_por_artista
+GROUP BY artista
+ORDER BY canciones DESC;</code></pre>
+          <div class="tabla">
+            <table>
+              <thead><tr><th>Wrapped</th><th>Artista</th><th>Canciones en el top 100</th><th>Mejor posición</th></tr></thead>
+              <tbody>
+                <tr><td>1.º</td><td>Keane</td><td>21</td><td>4</td></tr>
+                <tr class="tabla__resaltada"><td>2.º</td><td>Olivia Rodrigo</td><td>3</td><td>2</td></tr>
+                <tr><td>3.º</td><td>Arctic Monkeys</td><td>8</td><td>31</td></tr>
+                <tr><td>4.º</td><td>Madonna</td><td>3</td><td>9</td></tr>
+                <tr><td>5.º</td><td>Mon Laferte</td><td>5</td><td>8</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Ahí está la respuesta: una canción de Olivia es mi <strong>número 2 del año</strong> y su álbum se llevó 488 minutos. Contar canciones distintas no es lo mismo que contar reproducciones o minutos. Incluso probé a darle puntos a cada canción según su posición y sumarlos por artista, y tampoco logré reproducir el ranking: Olivia quedaba quinta. Spotify usa el tiempo real de escucha, y ese dato no viene en la playlist.</p>
+          <blockquote>Antes de sacar conclusiones, define qué estás midiendo.</blockquote>
+
+          <!-- Sección: nostalgia -->
+          <h2 id="nostalgia">¿Soy nostálgica o solo fan de Keane?</h2>
+          <p>Mi Wrapped es del 2026, pero el <strong>88 %</strong> de mis canciones salió antes de 2020 y solo 6 son de este año.</p>
+          <figure class="figura grafico">
+            <svg viewBox="0 0 640 300" role="img" aria-label="Canciones por década de lanzamiento: 80s 2, 90s 7, 2000 30, 2010 49, 2020 12."><path d="M20 260 H 620" stroke="#1F2A44" stroke-width="3"/><rect x="40" y="251" width="80" height="9" rx="6" fill="#C9D8FA"/><text x="80" y="241" text-anchor="middle" class="g-num">2</text><text x="80" y="290" text-anchor="middle">80s</text><rect x="155" y="227" width="80" height="33" rx="6" fill="#C9D8FA"/><text x="195" y="217" text-anchor="middle" class="g-num">7</text><text x="195" y="290" text-anchor="middle">90s</text><rect x="270" y="119" width="80" height="141" rx="6" fill="#2B63E6"/><text x="310" y="109" text-anchor="middle" class="g-num">30</text><text x="310" y="290" text-anchor="middle">2000</text><rect x="385" y="30" width="80" height="230" rx="6" fill="#2B63E6"/><text x="425" y="20" text-anchor="middle" class="g-num">49</text><text x="425" y="290" text-anchor="middle">2010</text><rect x="500" y="204" width="80" height="56" rx="6" fill="#1E8F4C"/><text x="540" y="194" text-anchor="middle" class="g-num">12</text><text x="540" y="290" text-anchor="middle">2020</text></svg>
+            <figcaption>Canciones por década según la fecha que trae el archivo.</figcaption>
+          </figure>
+          <p>Y el número real es todavía mayor. De las 12 canciones fechadas en esta década, 4 son reediciones de temas antiguos: <em>Happy Nation</em>, <em>Vienna</em>, <em>When You Were Young</em> y <em>Fly To Me</em>. Si las corregimos, <strong>al menos el 92 % de mi top es anterior a 2020</strong>. Y eso sin revisar los recopilatorios de Keane, que aparecen con fecha de 2013.</p>
+
+          <!-- Sección: energía y valencia -->
+          <h2 id="energia">Melancolía, pero con ritmo</h2>
+          <p>Crucé dos variables: <em>Energy</em>, qué tan intensa se siente una canción, y <em>Valence</em>, qué tan alegre suena. El 77 % de mis canciones tiene energía de 0,5 o más, pero eso no significa que sean alegres.</p>
+          <figure class="figura grafico">
+            <svg viewBox="0 0 640 400" role="img" aria-label="Dispersión de energía contra positividad de 100 canciones; 36 tienen energía alta y positividad baja. Las de Keane resaltadas en verde."><rect x="340.0" y="180.0" width="270.0" height="160.0" fill="#1E8F4C" opacity=".12"/><path d="M70 20 V 340 H 610" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M340.0 20 V 340 M70 180.0 H 610" stroke="#1F2A44" stroke-opacity=".25" stroke-dasharray="6 6"/><circle cx="454.5" cy="229.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="334.1" cy="201.1" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="559.2" cy="74.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="593.8" cy="211.7" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="542.0" cy="238.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="463.7" cy="250.7" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="461.5" cy="177.1" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="434.0" cy="89.1" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="403.2" cy="240.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="289.8" cy="310.5" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="324.9" cy="318.8" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="422.1" cy="173.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="391.3" cy="269.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="550.1" cy="195.0" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="399.4" cy="323.9" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="372.4" cy="64.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="364.8" cy="277.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="429.1" cy="242.7" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="344.3" cy="248.5" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="536.6" cy="129.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="363.2" cy="249.1" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="376.2" cy="91.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="499.3" cy="238.6" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="470.7" cy="293.9" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="309.2" cy="236.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="516.6" cy="232.8" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="542.0" cy="44.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="282.2" cy="192.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="531.2" cy="61.0" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="585.7" cy="78.9" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="319.5" cy="149.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="418.8" cy="294.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="523.1" cy="174.2" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="414.0" cy="214.9" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="383.7" cy="88.5" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="444.8" cy="145.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="434.5" cy="77.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="523.1" cy="206.9" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="419.4" cy="99.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="140.2" cy="299.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="506.9" cy="264.2" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="603.5" cy="237.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="440.4" cy="91.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="395.1" cy="194.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="415.1" cy="181.0" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="537.6" cy="260.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="491.7" cy="230.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="505.8" cy="212.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="421.5" cy="222.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="297.9" cy="325.9" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="522.0" cy="145.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="151.0" cy="295.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="572.7" cy="102.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="357.3" cy="210.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="561.9" cy="134.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="567.9" cy="75.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="361.6" cy="277.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="561.9" cy="264.5" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="527.9" cy="98.1" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="472.3" cy="141.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="369.2" cy="313.5" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="151.5" cy="288.2" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="549.0" cy="76.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="308.7" cy="294.9" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="132.6" cy="234.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="295.2" cy="186.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="537.1" cy="186.1" r="8" fill="#1E8F4C" fill-opacity="1" stroke="#fff" stroke-width="1.5"/><circle cx="459.3" cy="95.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="559.2" cy="76.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="523.6" cy="85.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="326.5" cy="237.9" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="438.3" cy="92.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="263.3" cy="102.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="476.1" cy="119.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="264.9" cy="319.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="72.8" cy="293.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="533.9" cy="297.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="414.5" cy="104.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="243.3" cy="206.9" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="448.0" cy="145.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="410.7" cy="57.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="526.8" cy="115.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="490.7" cy="115.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="458.8" cy="123.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="426.4" cy="41.1" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="322.7" cy="195.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="419.4" cy="210.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="317.3" cy="55.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="430.2" cy="163.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="207.7" cy="65.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="297.9" cy="228.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="596.0" cy="191.8" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="410.7" cy="84.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="493.4" cy="130.4" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="561.9" cy="155.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="250.9" cy="125.6" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="372.4" cy="196.0" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="413.4" cy="215.2" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="403.7" cy="122.7" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><circle cx="446.9" cy="148.3" r="6" fill="#2B63E6" fill-opacity="0.4" stroke="#fff" stroke-width="1.5"/><text x="610" y="376" text-anchor="end">más energía →</text><text transform="translate(46 180.0) rotate(-90)" text-anchor="middle">más alegría →</text></svg>
+            <figcaption>Cada punto es una canción y en verde están las de Keane. Zona sombreada: energía alta con poca alegría (36). Arriba a la derecha, enérgicas y alegres (41); abajo a la izquierda, tranquilas y tristes (18); arriba a la izquierda, tranquilas y alegres (5).</figcaption>
+          </figure>
+          <p><strong>36 canciones</strong> combinan energía alta con baja positividad. Y Keane es el responsable principal: sus canciones tienen más energía que el resto (0,70 frente a 0,64 en promedio) y bastante menos alegría (0,35 frente a 0,53). En resumen, hasta para ponerme melancólica necesito ritmo.</p>
+
+          <!-- Sección: géneros -->
+          <h2 id="generos">El misterio del género</h2>
+          <p>Wrapped dice que mi género favorito es el pop rock español. Pero en el archivo, <strong>49 de las 100 canciones no tienen género</strong>, incluidas las 21 de Keane. Entre las que sí lo tienen, los más frecuentes son alternativa latina (12), indie (8), garage rock (8) y rock en español (7).</p>
+          <p>Los géneros vienen asignados al artista, no a la canción, y muchos artistas no traen ninguno en la exportación. Spotify sí tiene esa información internamente y la combina con el tiempo de escucha, por eso puede llegar a una conclusión que con este archivo no podemos comprobar.</p>
+
+          <!-- Sección: premios -->
+          <h2 id="premios">Los premios que Spotify no me dio</h2>
+          <div class="tabla">
+            <table>
+              <thead><tr><th>Premio</th><th>Canción</th><th>Puntaje</th></tr></thead>
+              <tbody>
+                <tr><td>La más bailable</td><td>Soy Yo · Bomba Estéreo</td><td>0,89</td></tr>
+                <tr><td>La más energética</td><td>When You Were Young · The Killers</td><td>0,99</td></tr>
+                <tr><td>La que menos alegría transmite</td><td>My Shadow · Keane</td><td>0,04</td></tr>
+                <tr><td>La más popular en Spotify</td><td>Sweater Weather · The Neighbourhood</td><td>95 / 100</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sección: limitaciones -->
+          <h2 id="limitaciones">Lo que este análisis no puede decir</h2>
+          <ul class="lista">
+            <li>Solo tengo 100 canciones, no todo lo que escuché en el año.</li>
+            <li>No hay reproducciones ni minutos por canción, solo el orden del ranking.</li>
+            <li>Las características de audio son estimaciones de Spotify, no mediciones exactas.</li>
+            <li>Las fechas de las reediciones distorsionan el análisis por década.</li>
+          </ul>
+          <p>Con el historial completo, que Spotify permite solicitar desde la configuración de privacidad, se podrían medir minutos reales por artista y reproducir el Wrapped casi exacto. Esa queda como siguiente investigación.</p>
+
+          <div class="en-corto">
+            <span class="fig">EN CORTO</span>
+            <p>Wrapped mide tiempo de escucha; la playlist solo muestra un ranking. Por eso Olivia Rodrigo, con 3 canciones, me supera a Arctic Monkeys, que tiene 8. Además, al menos el 92 % de mi top es anterior a 2020 y Keane es la razón de mi "melancolía con ritmo".</p>
+          </div>
+        </article>
+
+        <!--==================== LATERAL ====================-->
+        <aside class="col-4 intro__texto">
+          <nav class="card indice" aria-label="En este artículo">
+            <span class="fig">EN ESTE ARTÍCULO</span>
+            <a href="#como-funciona"><span>→</span>¿Cómo funciona Wrapped?</a>
+            <a href="#extraccion"><span>→</span>Cómo conseguí los datos</a>
+            <a href="#diccionario"><span>→</span>Diccionario de variables</a>
+            <a href="#limpieza"><span>→</span>Limpieza y preparación</a>
+            <a href="#artistas"><span>→</span>¿Spotify se equivocó?</a>
+            <a href="#nostalgia"><span>→</span>Nostalgia</a>
+            <a href="#energia"><span>→</span>Melancolía con ritmo</a>
+            <a href="#generos"><span>→</span>El misterio del género</a>
+            <a href="#premios"><span>→</span>Los premios</a>
+            <a href="#limitaciones"><span>→</span>Limitaciones</a>
+          </nav>
+
+          <div class="card ficha">
+            <span class="fig">FICHA TÉCNICA</span>
+            <dl class="ficha__lista">
+              <dt>Datos</dt><dd>100 canciones × 25 variables</dd>
+              <dt>Fuente</dt><dd>Spotify, exportado con Exportify</dd>
+              <dt>Herramientas</dt><dd>Python (pandas), SQL</dd>
+              <dt>Técnicas</dt><dd>Limpieza, agregación, análisis exploratorio</dd>
+            </dl>
+          </div>
+
+          <div class="card card--punteada autora">
+            <img class="sticker" src="assets/gatos/gato-frente.png" alt="Gato de SilviData" width="84" height="88">
+            <div class="marca__texto">
+              <strong>Silvana Guardia</strong>
+              <span>Business Intelligence · Lima, Perú</span>
+            </div>
+          </div>
+
+          <a class="siguiente" href="articulo-sql-excel.html">
+            <span class="fig">SIGUIENTE ARTÍCULO →</span>
+            <span class="siguiente__titulo">¿Para qué sirve SQL si uso Excel?</span>
+          </a>
+        </aside>
+
+      </div>
+
+      <footer class="footer">
+        <span>SilviData · Llegas por la curiosidad, te quedas por la historia.</span>
+        <span>© 2027 Silvana Guardia · Lima, Perú</span>
+      </footer>
+    </main>
+
+  </div>
+</div>
+</body>
+</html>
