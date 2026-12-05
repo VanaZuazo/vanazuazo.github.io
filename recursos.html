@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursos · Silvana Guardia</title>
+  <meta name="description" content="Plantillas, guías, herramientas y canales con los que aprendí análisis de datos.">
+  <link rel="icon" href="assets/gatos/gato-avatar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Roboto+Mono:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+  <div class="shell">
+
+    <!-- Barra lateral -->
+    <nav class="sidebar" aria-label="Secciones">
+      <div class="menu">
+        <a class="menu__link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C 5 16, 8.5 14, 12 14 C 15.5 14, 19 16, 20 21"/></svg>
+          <span class="menu__texto">ABOUT</span>
+        </a>
+        <a class="menu__link" href="proyectos.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20 h8 M12 16 v4"/></svg>
+          <span class="menu__texto">PROYECTOS</span>
+        </a>
+        <a class="menu__link" href="articulos.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h9 l4 4 v14 H6 Z"/><path d="M9 11 h7 M9 15 h7"/></svg>
+          <span class="menu__texto">ARTÍCULOS</span>
+        </a>
+        <a class="menu__link menu__link--activo" href="recursos.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 L 21 7 V 17 L 12 22 L 3 17 V 7 Z"/></svg>
+          <span class="menu__texto">RECURSOS</span>
+        </a>
+        <a class="menu__link" href="blog.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 L 5 15 L 16 4 L 20 8 L 9 19 Z"/><path d="M14 6 L 18 10"/></svg>
+          <span class="menu__texto">BLOG</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Contenido -->
+    <main class="contenido">
+
+      <header class="topbar">
+        <div class="marca">
+          <div class="marca__avatar"><img src="assets/gatos/gato-avatar.png" alt="Gato de SilviData"></div>
+          <div class="marca__texto">
+            <span class="marca__nombre">SilviData</span>
+          </div>
+        </div>
+        <span class="estado-trabajo">Open to work</span>
+      </header>
+
+      <div class="intro__texto">
+        <h1 class="titulo-pagina"><span class="fino">Recur</span><span class="grueso">sos</span></h1>
+        <p class="bajada">Plantillas, guías y las herramientas y canales con los que aprendí. Úsalos en tus propios proyectos.</p>
+      </div>
+
+      <!-- Vista principal: tarjetas -->
+      <div class="bento">
+
+        <article class="card card--blanca ticket col-4 md-6 rot-izq">
+          <div class="ticket__cuerpo">
+            <span class="sello rot-izq alinear-inicio">PLANTILLA</span>
+            <h2 class="card__titulo">[Nombre de la plantilla]</h2>
+            <p class="card__texto">[Para qué sirve]</p>
+          </div>
+          <div class="ticket__pie">
+            <span>[.pbix]</span>
+            <a class="btn" href="#">Descargar ↓</a>
+          </div>
+        </article>
+
+        <article class="card card--verde ticket col-4 md-6 rot-leve">
+          <div class="ticket__cuerpo">
+            <span class="sello rot-izq alinear-inicio">GUÍA</span>
+            <h2 class="card__titulo">[Nombre de la guía]</h2>
+            <p class="card__texto">[Para qué sirve]</p>
+          </div>
+          <div class="ticket__pie">
+            <span>.pdf</span>
+            <a class="btn" href="#">Descargar ↓</a>
+          </div>
+        </article>
+
+        <article class="card card--crema ticket col-4 md-6">
+          <div class="ticket__cuerpo texto-azul">
+            <span class="sello rot-izq alinear-inicio">NOTION</span>
+            <h2 class="card__titulo">[Nombre de tu plantilla de Notion]</h2>
+            <p class="card__texto">[Cómo la usas y por qué te sirve]</p>
+          </div>
+          <div class="ticket__pie texto-azul">
+            <span>Notion</span>
+            <a class="btn" href="#" target="_blank" rel="noopener">Duplicar ↗</a>
+          </div>
+        </article>
+
+        <!-- Canales de YouTube -->
+        <article class="card col-4 md-6">
+          <span class="sello rot-izq alinear-inicio">APRENDÍ CON ELLOS</span>
+          <h2 class="card__titulo">Canales de YouTube que sigo</h2>
+          <ul class="lista-scroll" aria-label="Canales de YouTube">
+            <li><span>[Canal] <span class="ligero">· [qué aprendiste]</span></span><a href="#" target="_blank" rel="noopener" aria-label="Ver canal">↗</a></li>
+            <li><span>[Canal] <span class="ligero">· [qué aprendiste]</span></span><a href="#" target="_blank" rel="noopener" aria-label="Ver canal">↗</a></li>
+            <li><span>[Canal] <span class="ligero">· [qué aprendiste]</span></span><a href="#" target="_blank" rel="noopener" aria-label="Ver canal">↗</a></li>
+            <li><span>[Canal] <span class="ligero">· [qué aprendiste]</span></span><a href="#" target="_blank" rel="noopener" aria-label="Ver canal">↗</a></li>
+            <li><span>[Canal] <span class="ligero">· [qué aprendiste]</span></span><a href="#" target="_blank" rel="noopener" aria-label="Ver canal">↗</a></li>
+            <li><span>[Canal] <span class="ligero">· [qué aprendiste]</span></span><a href="#" target="_blank" rel="noopener" aria-label="Ver canal">↗</a></li>
+          </ul>
+          <span class="nota-pie">↓ desliza para ver más</span>
+        </article>
+
+        <!-- Herramientas -->
+        <article class="card card--crema col-4 md-6 rot-izq">
+          <span class="sello rot-der texto-azul alinear-inicio">MI DÍA A DÍA</span>
+          <h2 class="card__titulo texto-azul">Herramientas que uso</h2>
+          <div class="fila">
+            <span class="chip chip--azul-relleno">Power BI</span>
+            <span class="chip texto-azul">Tableau</span>
+            <span class="chip chip--verde-relleno">SQL</span>
+            <span class="chip texto-azul">AppSheet</span>
+            <span class="chip chip--azul-relleno">PowerApps</span>
+            <span class="chip texto-azul">Python</span>
+            <span class="chip texto-azul">Notion</span>
+          </div>
+        </article>
+
+        <!-- Pídemelo -->
+        <article class="card card--punteada card--centrada col-4 md-6">
+          <img class="sticker sticker--mediano sticker--centro" src="assets/gatos/gato-cafe.png" alt="Gato de SilviData con su café">
+          <p class="pide">¿Qué recurso <strong>te serviría?</strong></p>
+          <a class="btn btn--blanco alinear-inicio" href="#">Pídemelo →</a>
+        </article>
+
+      </div>
+
+      <footer class="footer">
+        <span>SilviData · Llegas por la curiosidad, te quedas por la historia.</span>
+        <span>© 2027 Silvana Guardia · Lima, Perú</span>
+      </footer>
+    </main>
+
+  </div>
+</div>
+</body>
+</html>
