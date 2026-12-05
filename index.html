@@ -3,246 +3,198 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Silvana Guardia · SilviData</title>
-  <meta name="description" content="Portafolio de Silvana Guardia: Business Intelligence y análisis de datos en Lima, Perú.">
-  <link rel="icon" href="assets/gatos/gato-avatar.png">
+  <title>Silvana Guardia :: Mi perfil</title>
+  <meta name="description" content="Portafolio de Silvana Guardia: desarrollo web, UX/UI y programación.">
+  <link rel="icon" href="img/avatar-cara.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Roboto+Mono:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-<div class="app">
-  <div class="shell">
+<div class="sitio">
 
-    <!-- Barra lateral -->
-    <nav class="sidebar" aria-label="Secciones">
-      <div class="menu">
-        <a class="menu__link menu__link--activo" href="index.html" aria-current="page">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C 5 16, 8.5 14, 12 14 C 15.5 14, 19 16, 20 21"/></svg>
-          <span class="menu__texto">ABOUT</span>
-        </a>
-        <a class="menu__link" href="proyectos.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20 h8 M12 16 v4"/></svg>
-          <span class="menu__texto">PROYECTOS</span>
-        </a>
-        <a class="menu__link" href="articulos.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h9 l4 4 v14 H6 Z"/><path d="M9 11 h7 M9 15 h7"/></svg>
-          <span class="menu__texto">ARTÍCULOS</span>
-        </a>
-        <a class="menu__link" href="recursos.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 L 21 7 V 17 L 12 22 L 3 17 V 7 Z"/></svg>
-          <span class="menu__texto">RECURSOS</span>
-        </a>
-        <a class="menu__link" href="blog.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 L 5 15 L 16 4 L 20 8 L 9 19 Z"/><path d="M14 6 L 18 10"/></svg>
-          <span class="menu__texto">BLOG</span>
-        </a>
+  <header>
+    <div class="barra-sup">
+      <div class="envoltura">
+        <div class="logo">silvi<span>5</span></div>
+        <form class="buscador" id="buscador"><label for="buscar">Buscar:</label><input id="buscar" type="text"><button type="submit">Ir</button></form>
+        <div class="bienvenida">Bienvenid@, <b>visitante</b></div>
       </div>
-    </nav>
+    </div>
+    <nav class="pestanas" aria-label="Secciones del perfil"><div class="envoltura">
+      <a href="index.html" data-pestana="perfil" class="is-activa" aria-current="page">Perfil</a><a href="proyectos.html" data-pestana="proyectos">Proyectos</a><a href="servicios.html" data-pestana="servicios">Servicios</a><a href="https://vanacode.neocities.org/" data-enlace="neocities" target="_blank" rel="noopener">Notas ↗</a>
+    </div></nav>
+  </header>
 
-    <!-- Contenido -->
-    <main class="contenido">
 
-      <header class="topbar">
-        <div class="marca">
-          <div class="marca__avatar"><img src="assets/gatos/gato-avatar.png" alt="Gato de SilviData"></div>
-          <div class="marca__texto">
-            <span class="marca__nombre">SilviData</span>
+  <main class="envoltura vista">
+
+    <div class="titulo-perfil"><h1>Silvana :: Mi perfil</h1><small>(427 visitas)</small></div>
+
+    <section class="columnas">
+
+      <div class="col col--izq">
+        <div>
+          <div class="foto-perfil"><img src="img/avatar-cara.png" alt="Avatar de Silvana"></div>
+          <a class="ver-fotos" href="proyectos.html">Ver mis 8 proyectos</a>
+        </div>
+        <ul class="acciones">
+          <li><a href="servicios.html"><span class="icono">$</span>Contratarme</a></li>
+          <li><button type="button" data-abrir-chat><span class="icono">@</span>Enviar mensaje</button></li>
+          <li><a href="proyectos.html"><span class="icono">★</span>Ver proyectos</a></li>
+          <li><a href="https://vanacode.neocities.org/" data-enlace="neocities" target="_blank" rel="noopener"><span class="icono">✎</span>Leer mis notas</a></li>
+        </ul>
+        <div class="redes">
+          <p class="subtitulo">Mis redes</p>
+          <div class="redes__lista">
+            <a class="red" href="https://www.behance.net/VanaCode" data-enlace="behance" target="_blank" rel="noopener">Behance</a>
+            <a class="red" href="https://github.com/VanaZuazo/" data-enlace="github" target="_blank" rel="noopener">GitHub</a>
+            <a class="red" href="https://www.instagram.com/vana.code" data-enlace="instagram" target="_blank" rel="noopener">Instagram</a>
+            <a class="red" href="https://www.tiktok.com/@vana.code" data-enlace="tiktok" target="_blank" rel="noopener">TikTok</a>
           </div>
         </div>
-        <span class="estado-trabajo">Open to work</span>
-      </header>
-
-      <div class="bento">
-
-        <!-- Perfil -->
-        <section class="card card--grande col-6">
-          <span class="fig">FIG. 01 — PERFIL</span>
-          <h1 class="perfil__nombre"><span class="fino">Silvana</span><span class="grueso">Guardia</span></h1>
-          <span class="perfil__rol">Business Intelligence · Lima, Perú</span>
-          <p class="card__texto">
-            Especialista en transformar datos en decisiones. Con más de 4 años convirtiendo grandes volúmenes de información en insights accionables que impulsan el crecimiento de negocios.
-            <span class="subrayado-mano">Creo que un buen dashboard vale más que mil reuniones.</span>
-          </p>
-          <div class="fila">
-            <span class="chip chip--blanco">Data Analytics</span>
-            <span class="chip">Power BI</span>
-            <span class="chip chip--verde">SQL</span>
-          </div>
-        </section>
-
-        <!-- Música -->
-        <section class="card card--repartida col-3">
-          <span class="fig">FIG. 02 — SONANDO</span>
-          <div class="musica__disco">
-            <div class="portada">
-              <svg class="portada__vinilo" viewBox="0 0 100 100" fill="none" stroke="#FFFFFF" stroke-linecap="round" role="img" aria-label="Ilustración de un disco de vinilo">
-                <circle cx="50" cy="52" r="40" stroke-width="2.5"/>
-                <path d="M50 18 A34 34 0 0 1 84 52" stroke-width="1.2" stroke-dasharray="3 4"/>
-                <path d="M16 52 A34 34 0 0 1 30 25" stroke-width="1.2" stroke-dasharray="3 4"/>
-                <circle cx="50" cy="52" r="27" stroke-width="1.2"/>
-                <path d="M50 79 A27 27 0 0 1 23 52" stroke-width="1.2" stroke-dasharray="2 4"/>
-                <circle cx="50" cy="52" r="13" fill="#FFFFFF" stroke-width="2"/>
-                <circle cx="50" cy="52" r="2.5" fill="#2B63E6" stroke="none"/>
-                <path d="M90 8 L 78 30 L 64 40" stroke-width="2.5"/>
-                <circle cx="90" cy="8" r="3" fill="#FFFFFF" stroke="none"/>
-              </svg>
-              <img class="portada__gato" src="assets/gatos/gato-sorprendido.png" alt="">
-            </div>
-            <div class="marca__texto">
-              <strong>Keane</strong>
-              <span class="perfil__rol">playlist · Silvana</span>
-            </div>
-          </div>
-          <ol class="musica__lista">
-            <li><span class="musica__numero">01</span><strong>Bedshaped</strong></li>
-            <li><span class="musica__numero">02</span>Nothing In My Way</li>
-            <li><span class="musica__numero">03</span>Crystal Ball</li>
-            <li><span class="musica__numero">04</span>A Bad Dream</li>
-          </ol>
-          <div class="musica__controles">
-            <svg class="musica__barra" viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
-              <path d="M2 7 C 30 4, 50 10, 80 7"/>
-              <path d="M80 7 C 120 5, 160 9, 198 7" stroke-dasharray="3 6"/>
-              <circle cx="80" cy="7" r="4" fill="#FFFFFF"/>
-            </svg>
-            <a class="btn-play" href="https://open.spotify.com/playlist/2A7I3FIxWbEZyjYhnAdfTz?si=f89b0c01eb9b4f2f" target="_blank" rel="noopener" aria-label="Escuchar mi playlist en Spotify">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="#2B63E6" aria-hidden="true"><path d="M5 3 L 15 9 L 5 15 Z"/></svg>
-            </a>
-          </div>
-        </section>
-
-        <!-- Intereses -->
-        <section class="card col-3">
-          <span class="fig">FIG. 03 — INTERESES</span>
-          <svg class="dona" viewBox="0 0 220 220" fill="none" role="img" aria-label="Dona decorativa con cuatro intereses: correr, dibujar, viajes y lectura">
-            <circle cx="110" cy="110" r="78" stroke="#FFFFFF" stroke-width="30" stroke-dasharray="113 377" transform="rotate(-90 110 110)"/>
-            <circle cx="110" cy="110" r="78" stroke="#CFDDFF" stroke-width="30" stroke-dasharray="113 377" stroke-dashoffset="-123" transform="rotate(-90 110 110)"/>
-            <circle cx="110" cy="110" r="78" stroke="#8EAEFF" stroke-width="30" stroke-dasharray="113 377" stroke-dashoffset="-246" transform="rotate(-90 110 110)"/>
-            <circle cx="110" cy="110" r="78" stroke="#1E8F4C" stroke-width="30" stroke-dasharray="113 377" stroke-dashoffset="-369" transform="rotate(-90 110 110)"/>
-            <path d="M110 22 C 162 20, 200 60, 199 112 C 198 166, 156 199, 108 198 C 58 197, 21 160, 22 108 C 23 58, 60 25, 112 24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-            <path d="M110 64 C 136 63, 157 84, 156 111 C 155 137, 134 157, 108 156 C 83 155, 63 134, 64 108 C 65 83, 86 65, 112 66" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-          <ul class="leyenda">
-            <li><span class="leyenda__color color-1"></span>Correr</li>
-            <li><span class="leyenda__color color-2"></span>Dibujar</li>
-            <li><span class="leyenda__color color-3"></span>Viajes</li>
-            <li><span class="leyenda__color color-4"></span>Lectura</li>
-          </ul>
-          <span class="nota-mano rot-izq sticker--derecha">(no es un cálculo, es un mood)</span>
-        </section>
-
-        <!-- Redes -->
-        <section class="card col-3">
-          <span class="fig">FIG. 04 — REDES</span>
-          <div class="redes">
-            <a class="red rot-izq" href="#" aria-label="LinkedIn" title="LinkedIn"><img src="assets/iconos/linkedin.png" alt=""></a>
-            <a class="red rot-der" href="#" aria-label="Behance" title="Behance"><img src="assets/iconos/behance.png" alt=""></a>
-            <a class="red red--blanca red--texto rot-izq" href="#" title="Tableau">Tableau</a>
-            <a class="red rot-der" href="#" aria-label="Instagram" title="Instagram"><img src="assets/iconos/instagram.png" alt=""></a>
-            <a class="red rot-izq" href="#" aria-label="YouTube" title="YouTube"><img src="assets/iconos/youtube.png" alt=""></a>
-            <a class="red red--verde red--texto rot-der" href="#" title="Threads">Threads</a>
-          </div>
-        </section>
-
-        <!-- Educación -->
-        <section class="card col-4">
-          <span class="fig">FIG. 05 — EDUCACIÓN</span>
-          <div class="dos-columnas">
-            <div class="hito hito--linea">
-              <span class="hito__titulo">Desarrollo de Sistemas de Información</span>
-              <span class="hito__lugar">[Institución]</span>
-              <span class="hito__fecha">2025 – 2027 · en curso</span>
-            </div>
-            <div class="hito hito--linea">
-              <span class="hito__titulo">Marketing y Publicidad</span>
-              <span class="hito__lugar">Instituto SISE</span>
-              <span class="hito__fecha">2012 – 2023 · trunco</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- Experiencia -->
-        <section class="card col-5">
-          <span class="fig">FIG. 06 — EXPERIENCIA</span>
-          <svg class="linea-tiempo" viewBox="0 0 400 20" preserveAspectRatio="none" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
-            <path d="M8 10 C 120 8, 260 12, 392 10"/>
-            <circle cx="10" cy="10" r="7" fill="#1E8F4C"/>
-            <circle cx="210" cy="10" r="7" fill="#FFFFFF"/>
-          </svg>
-          <div class="dos-columnas">
-            <div class="hito">
-              <span class="hito__fecha">2016 – 2018</span>
-              <span class="hito__titulo">Analista de Créditos</span>
-              <span class="hito__lugar">Buró Group · Lima</span>
-            </div>
-            <div class="hito">
-              <span class="hito__fecha">2021 – 2026</span>
-              <span class="hito__titulo">Analista</span>
-              <span class="hito__lugar">A365 · UHD</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- Herramientas -->
-        <section class="card col-7">
-          <div class="fila fila--entre">
-            <span class="fig">FIG. 07 — HERRAMIENTAS</span>
-            <span class="nota-pie">■■■ avanzado · ■■□ intermedio</span>
-          </div>
-          <ul class="lista-repartida">
-            <li class="herramienta">
-              <span class="herramienta__nombre">Power BI / Tableau / Looker</span>
-              <span class="herramienta__nivel">Avanzado
-                <span class="cuadritos" aria-hidden="true"><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito cuadrito--lleno"></span></span>
-              </span>
-            </li>
-            <li class="herramienta">
-              <span class="herramienta__nombre">SQL / PostgreSQL / MySQL</span>
-              <span class="herramienta__nivel">Intermedio
-                <span class="cuadritos" aria-hidden="true"><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito"></span></span>
-              </span>
-            </li>
-            <li class="herramienta">
-              <span class="herramienta__nombre">Appsheet / PowerApps</span>
-              <span class="herramienta__nivel">Avanzado
-                <span class="cuadritos" aria-hidden="true"><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito cuadrito--lleno"></span></span>
-              </span>
-            </li>
-            <li class="herramienta">
-              <span class="herramienta__nombre">Python / R</span>
-              <span class="herramienta__nivel">Intermedio
-                <span class="cuadritos" aria-hidden="true"><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito cuadrito--lleno"></span><span class="cuadrito"></span></span>
-              </span>
-            </li>
-          </ul>
-        </section>
-
-        <!-- Cómo trabajo -->
-        <section class="card col-5">
-          <span class="fig">FIG. 08 — CÓMO TRABAJO</span>
-          <div class="fila">
-            <span class="estampita rot-der">Storytelling</span>
-            <span class="estampita estampita--verde rot-der">Trabajo en equipo</span>
-            <span class="estampita estampita--crema rot-leve">Resolución de problemas</span>
-            <span class="estampita estampita--blanca rot-der">Visión de negocio</span>
-          </div>
-          <div class="card__acciones">
-            <span class="nota-mano rot-izq">aquí trabajando →</span>
-            <img class="sticker sticker--mediano" src="assets/gatos/gato-laptop.png" alt="Gato de SilviData trabajando en su laptop">
-          </div>
-        </section>
-
       </div>
 
-      <footer class="footer">
-        <span>SilviData · Llegas por la curiosidad, te quedas por la historia.</span>
-        <span>© 2027 Silvana Guardia · Lima, Perú</span>
-      </footer>
-    </main>
+      <div class="col col--centro">
+        <div class="url"><b id="url-sitio">vanazuazo.github.io</b> · <button type="button" class="enlace-boton" id="copiar-url">Mándasela a tus amigos</button> <span class="copiado" id="copiado" hidden>¡Copiado!</span></div>
+        <div class="estado">Estado: <b id="estado-texto">Ausente (programando)</b> · <button type="button" id="cambiar-estado">cambiar</button></div>
+        <dl class="datos">
+          <div class="dato"><dt>Rol / Estado</dt><dd>Desarrollo web y UX/UI / Disponible para freelance</dd></div>
+          <div class="dato"><dt>Ubicación</dt><dd>Lima, Perú</dd></div>
+          <div class="dato"><dt>Hago</dt><dd>Webs, apps pequeñas e interfaces</dd></div>
+          <div class="dato"><dt>Ahora mismo</dt><dd>CodeTober y este portafolio</dd></div>
+          <div class="dato dato--ancho"><dt>Buscando</dt><dd>Proyectos donde haya un problema real que resolver, no solo una web bonita</dd></div>
+        </dl>
+        <div>
+          <p class="subtitulo">Herramientas favoritas</p>
+          <div class="herramientas">
+            <span class="herramienta">HTML</span><span class="herramienta">CSS</span><span class="herramienta">JS</span><span class="herramienta">Figma</span><span class="herramienta">Elec<br>tron</span><span class="herramienta">Git</span>
+          </div>
+        </div>
+        <p class="frase">Construyo cosas digitales y documento el proceso, aunque todavía no me sienta lista.</p>
+        <div class="acerca">
+          <div>
+            <p class="subtitulo">Acerca de mí</p>
+            <p>Diseño y programo interfaces. Me gusta encontrar qué está fallando en una web o una app y pensar cómo arreglarlo. Extraño cuando internet era más raro y más personal, por eso este perfil se ve así.</p>
+          </div>
+          <div>
+            <p class="subtitulo">Intereses</p>
+            <div class="intereses"><span>UX/UI</span><span>Frontend</span><span>Animaciones web</span><span>Videojuegos indie</span><span>Rediseños</span><span>Internet de los 2000</span><span>Libros</span></div>
+          </div>
+          <div class="mood"><b>Mood:</b> programando en pantuflas ☆</div>
+        </div>
+      </div>
 
-  </div>
+      <aside class="col col--der">
+        <div class="contadores">
+          <div class="contador"><span><a href="">8 Proyectos</a></span><span class="barrita barrita--80"><i></i></span></div>
+          <div class="contador"><span><a href="" target="_blank" rel="noopener">12 Notas</a></span><span class="barrita barrita--60"><i></i></span></div>
+          <div class="contador"><span><a href="">3 Comentarios</a></span><span class="barrita barrita--30"><i></i></span></div>
+          <div class="contador"><span><b>1 Videojuego secreto</b></span><span class="barrita barrita--10"><i></i></span></div>
+        </div>
+
+        <div class="reproductor">
+          <div class="reproductor__fila">
+            <div class="reproductor__portada">♫</div>
+            <div class="reproductor__info"><div class="reproductor__tema" id="tema">Narcisista por excelencia</div><div class="reproductor__lista" id="nombre-lista">PXNDX</div></div>
+          </div>
+          <div class="reproductor__fila reproductor__fila--controles">
+            <div class="reproductor__botones">
+              <button type="button" id="anterior" aria-label="Tema anterior">◀◀</button>
+              <button type="button" class="play" id="play" aria-label="Reproducir">▶</button>
+              <button type="button" id="siguiente" aria-label="Tema siguiente">▶▶</button>
+            </div>
+            <span class="reproductor__lista" id="tiempo">00:00</span>
+          </div>
+          <div class="progreso"><i id="progreso"></i></div>
+        </div>
+
+        <div>
+          <p class="subtitulo">Journal <a href="https://vanacode.neocities.org/" target="_blank" rel="noopener">(ver las 12 en Neocities)</a></p>
+          <ul class="lista-simple">
+            <li><a href="#" data-enlace="neocities" target="_blank" rel="noopener">Jerarquía visual en 5 minutos</a> <span>· 25 oct</span></li>
+            <li><a href="#" data-enlace="neocities" target="_blank" rel="noopener">Flexbox vs Grid, sin llorar</a> <span>· 18 oct</span></li>
+            <li><a href="#" data-enlace="neocities" target="_blank" rel="noopener">Apuntes de accesibilidad</a> <span>· 10 oct</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="subtitulo">Amigos conectados</p>
+          <div class="conectados">
+            <div class="conectado"><span class="conectado__punto"></span><div><b>[ Claude ] ~el robot~ ☆</b><em>¿ya arreglaste ese botón?</em></div></div>
+            <div class="conectado"><span class="conectado__punto"></span><div><b>ღ CSS ღ</b><em>..... ahhhhh no se puede centrar ese div</em></div></div>
+            <div class="conectado"><span class="conectado__punto"></span><div><b>°º¤ø,¸ Java ¸,ø¤º°</b><em>te odiaba pero aprendí a quererte</em></div></div>
+            <div class="conectado"><span class="conectado__punto"></span><div><b>**Bug del viernes**</b><em>...toy aquí desde el lunes xD</em></div></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="paneles">
+      <article class="panel">
+        <h2 class="panel__titulo">Actualizaciones recientes</h2>
+        <div class="panel__sub"><a href="proyectos.html">Ver todos los proyectos</a></div>
+        <div class="panel__cuerpo">
+          <div class="actualizacion"><div><a href="index.html">Silvana</a> subió una nota nueva: <a href="https://vanacode.neocities.org/" data-enlace="neocities" target="_blank" rel="noopener">Jerarquía visual</a><span>25 oct 2026, 11:42 p. m.</span></div><span class="miniatura">✎</span></div>
+          <div class="actualizacion"><div><a href="index.html">Silvana</a> terminó el proyecto <a href="proyecto.html?p=asistente">Asistente</a><span>20 oct 2026, 3:15 a. m.</span></div><span class="miniatura">☀</span></div>
+          <div class="actualizacion"><div><a href="index.html">Silvana</a> agregó <a href="proyecto.html?p=portafolio">Este portafolio</a> a su Top 8<span>1 oct 2026, 9:03 a. m.</span></div><span class="miniatura">♥</span></div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2 class="panel__titulo">Top 8 proyectos</h2>
+        <div class="panel__sub"><a href="proyectos.html">Ver los 8</a><a href="#" data-enlace="behance" target="_blank" rel="noopener">Casos en Behance</a></div>
+        <div class="panel__cuerpo top8" id="top8"></div>
+      </article>
+    </section>
+
+    <section class="panel comentarios">
+      <h2 class="panel__titulo">Comentarios (3)</h2>
+      <div class="panel__cuerpo" data-comentarios>
+      </div>
+    </section>
+
+    <footer class="pie"><span>© 2026 · hecho por vanacode</span><span class="pie__redes"><a href="#" data-enlace="behance" target="_blank" rel="noopener">Behance</a><a href="#" data-enlace="github" target="_blank" rel="noopener">GitHub</a><a href="#" data-enlace="instagram" target="_blank" rel="noopener">Instagram</a><a href="#" data-enlace="tiktok" target="_blank" rel="noopener">TikTok</a></span><span>Se ve mejor en 1024x768 xD</span></footer>
+  </main>
 </div>
+
+<div class="aviso-msn" id="aviso-msn" role="status">
+  <div class="aviso-msn__barra"><span>Messenger</span><button type="button" id="cerrar-aviso" aria-label="Cerrar aviso">×</button></div>
+  <div class="aviso-msn__cuerpo"><img src="img/avatar-cara.png" alt=""><div><b>Silvana</b> acaba de iniciar sesión.<br><button type="button" data-abrir-chat>Abrir conversación</button></div></div>
+</div>
+
+<button type="button" class="burbuja-msn" id="burbuja-msn" hidden aria-label="Abrir chat con Silvana" title="Chatea con Silvana" data-abrir-chat><img src="img/avatar-pensativa.jpg" alt=""></button>
+
+<section class="msn" id="chat" hidden aria-label="Conversación con Silvana">
+  <div class="msn__barra"><span>.·:*¨☆ Silvana ☆¨*:·. ~ Los Malaventurados No Lloran... pero yo sí~</span><button type="button" class="msn__cerrar" id="cerrar-chat" aria-label="Cerrar chat">×</button></div>
+  <div class="msn__cuerpo">
+    <div class="msn__para">Para: <b>.·:*¨☆ Silvana ☆¨*:·.</b> <span id="nick-estado">(Ausente (programando))</span></div>
+    <div class="msn__principal">
+      <div class="historial" id="historial" aria-live="polite">
+        <div class="mensaje mensaje--silvana"><div class="mensaje__quien">Silvana dice:</div><p class="mensaje__texto">holaaa ☆ ¿vienes por un proyecto o a mandarme zumbidos?</p></div>
+      </div>
+      <div class="escribiendo" id="escribiendo"></div>
+      <div class="guinos" role="group" aria-label="Zumbido y guiños">
+        <button type="button" class="zumbido" data-guino="zumbido">Zumbido</button>
+        <button type="button" data-guino="beso">Beso</button>
+        <button type="button" data-guino="corazones">Corazones</button>
+        <button type="button" data-guino="risa">Carcajada</button>
+        <button type="button" data-guino="globo">Globo</button>
+        <button type="button" data-guino="guino">Guiño</button>
+      </div>
+      <form class="formulario" id="formulario-chat">
+        <label for="mensaje-chat" hidden>Tu mensaje</label>
+        <textarea id="mensaje-chat" placeholder="Escribe aquí..."></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+    <div class="msn__fotos"><img src="img/foto-emo.jpg" alt="Foto de Silvana" id="foto-silvana"><img src="img/gato.jpg" alt="Foto del visitante: un gato siamés" class="visitante"></div>
+  </div>
+</section>
+
+  <script src="js/datos.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/perfil.js"></script>
 </body>
 </html>
